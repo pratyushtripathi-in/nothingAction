@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">nothingAction</string>
+    <string name="accessibility_service_description">Enables the Nothing OS Action Button features. Long press for Sound Profile, Double press for Camera, Short press for Flashlight.</string>
+    <string name="accessibility_service_summary">Nothing OS Action Button features</string>
+    <string name="shortcut_trigger">Trigger Action</string>
+    <string name="shortcut_flashlight">Toggle Flashlight</string>
+    <string name="shortcut_sound">Sound Profile</string>
+</resources>

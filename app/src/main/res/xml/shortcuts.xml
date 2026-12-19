@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="trigger_action"
+        android:enabled="true"
+        android:icon="@drawable/ic_flashlight_on"
+        android:shortcutShortLabel="@string/shortcut_trigger">
+        <intent
+            android:action="com.example.nothingaction.TRIGGER_ACTION"
+            android:targetPackage="com.example.nothingaction"
+            android:targetClass="com.example.nothingaction.SinglePressActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="toggle_flashlight"
+        android:enabled="true"
+        android:icon="@drawable/ic_flashlight_on"
+        android:shortcutShortLabel="@string/shortcut_flashlight">
+        <intent
+            android:action="com.example.nothingaction.TRIGGER_ACTION"
+            android:targetPackage="com.example.nothingaction"
+            android:targetClass="com.example.nothingaction.SinglePressActivity">
+            <extra android:name="action_type" android:value="FLASHLIGHT" />
+        </intent>
+    </shortcut>
+    <shortcut
+        android:shortcutId="toggle_sound"
+        android:enabled="true"
+        android:icon="@drawable/ic_ring"
+        android:shortcutShortLabel="@string/shortcut_sound">
+        <intent
+            android:action="com.example.nothingaction.TRIGGER_ACTION"
+            android:targetPackage="com.example.nothingaction"
+            android:targetClass="com.example.nothingaction.SinglePressActivity">
+            <extra android:name="action_type" android:value="SOUND_PROFILE" />
+        </intent>
+    </shortcut>
+</shortcuts>
